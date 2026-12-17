@@ -1,0 +1,8 @@
+{
+  "task.saveBeforeRun": "always",
+  "python.terminal.executeInFileDir": false,
+  "files.encoding": "utf8",
+  "files.exclude": {
+    "**/__pycache__": true
+  }
+}
