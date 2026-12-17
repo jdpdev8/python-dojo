@@ -48,4 +48,12 @@ CÓMO EJECUTARLO Y CORREGIRLO
 """
 
 # ---- TU CÓDIGO AQUÍ ----
-
+ventas = 1200
+costes = 850
+unidades = 40
+beneficio = ventas-costes
+margen = beneficio/ventas
+precio_medio = ventas/unidades
+print(beneficio)
+print(margen)
+print(precio_medio)

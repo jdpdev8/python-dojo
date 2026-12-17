@@ -45,4 +45,6 @@ CÓMO EJECUTARLO Y CORREGIRLO
 """
 
 # ---- TU CÓDIGO AQUÍ ----
-
+print("¡Hola, Python!") # Texto sencillo entre comillas
+print("Me llamo Julian")
+print(2+3*4) # Operación matemática
