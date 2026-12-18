@@ -51,4 +51,11 @@ CÓMO EJECUTARLO Y CORREGIRLO
 cliente = "   ana lópez garcía   "
 
 # ---- TU CÓDIGO AQUÍ ----
-
+limpio = cliente.strip()
+nombre_bonito = limpio.title()
+mayusculas = limpio.upper()
+longitud = len(limpio)
+primer_nombre = nombre_bonito.split()[0]
+inicial = nombre_bonito[0]
+tiene_lopez = "lópez" in limpio
+print(nombre_bonito)

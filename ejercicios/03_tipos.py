@@ -53,4 +53,11 @@ precio_texto = "19.99"
 unidades_texto = "3"
 
 # ---- TU CÓDIGO AQUÍ ----
-
+precio = float(precio_texto)
+unidades = int(unidades_texto)
+total = precio * unidades
+total_redondeado = round(total, 2)
+es_caro = total > 50
+frase = "Total: "+str(total_redondeado)
+print(frase)
+print(type(total))

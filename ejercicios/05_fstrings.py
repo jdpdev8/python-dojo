@@ -53,4 +53,8 @@ valor = 1234567.891
 margen = 0.23456
 
 # ---- TU CÓDIGO AQUÍ ----
-
+texto_valor = f"{valor:,.2f}"
+texto_es = texto_valor.replace(",", "x").replace(".", ",").replace("x", ".")
+texto_margen = f"{margen:.1%}"
+linea = f"{empresa} vale {texto_es} € con un margen del {texto_margen}"
+print(linea)
