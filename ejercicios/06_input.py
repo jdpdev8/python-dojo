@@ -49,4 +49,8 @@ CÓMO EJECUTARLO Y CORREGIRLO
 """
 
 # ---- TU CÓDIGO AQUÍ ----
-
+nombre = input("¿Cómo te llamas? ")
+edad = int(input("¿Cuántos años tienes? "))
+print(f"Hola {nombre}, el año que viene tendrás {edad +1} años.")
+precio = float(input("Precio: "))
+print(f"Con IVA: {precio*1.21:.2f}")

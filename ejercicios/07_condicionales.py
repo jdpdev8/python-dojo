@@ -52,4 +52,16 @@ CÓMO EJECUTARLO Y CORREGIRLO
 """
 
 # ---- TU CÓDIGO AQUÍ ----
-
+deuda_neta = float(input("Deuda neta: "))
+EBITDA = float(input("EBITDA: "))
+if EBITDA <= 0:
+    print("EBITDA no válido")
+else:
+    ratio = deuda_neta / EBITDA
+    print(f"Ratio: {ratio:.1f}x")
+    if ratio < 2:
+        print("Apalancamiento bajo")
+    elif ratio <= 4:
+        print("Apalancamiento moderado")
+    else:
+        print("Apalancamiento alto")
