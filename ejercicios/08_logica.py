@@ -47,4 +47,15 @@ CÓMO EJECUTARLO Y CORREGIRLO
 """
 
 # ---- TU CÓDIGO AQUÍ ----
-
+edad = int(input("Edad: "))
+respuesta_entrada = input("¿Tienes entrada? (s/n) ").strip().lower()
+tiene_entrada = respuesta_entrada == "s" # registra respuesta a "¿Tienes entrada?" como TRUE o FALSE
+respuesta_adulto = input("¿Vienes con un adulto? (s/n) ").strip().lower()
+con_adulto = respuesta_adulto == "s" # registra respuesta a "¿Vienes con un adulto?" como TRUE o FALSE
+if edad >= 18 and tiene_entrada:
+    print("Puedes entrar")
+else:
+    if edad < 18 and con_adulto and tiene_entrada:
+        print("Puedes entrar")
+    else:
+        print("No puedes entrar")

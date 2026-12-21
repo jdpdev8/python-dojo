@@ -59,3 +59,19 @@ gastos = [12.5, 30, 7.25, 45, 3]
 
 # ---- TU CÓDIGO AQUÍ ----
 
+# PARTE A:
+compra.append("café")
+compra.insert(0, "agua")
+compra.remove("leche")
+primero = compra[0]
+ultimo = compra[-1]
+n_productos = len(compra)
+
+# PARTE B:
+total = sum(gastos)
+maximo = max(gastos)
+minimo = min(gastos)
+ordenados = sorted(gastos)
+tres_mayores = sorted(gastos, reverse=True)[0:3]
+print(compra)
+print(total)

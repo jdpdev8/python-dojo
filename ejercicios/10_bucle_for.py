@@ -57,4 +57,13 @@ CÓMO EJECUTARLO Y CORREGIRLO
 ventas_mensuales = [100, 120, 90, 150, 130, 170]
 
 # ---- TU CÓDIGO AQUÍ ----
-
+total = 0
+acumulado = []
+meses_fuertes = 0
+for venta in ventas_mensuales:
+    total = total + venta
+    acumulado.append(total)
+    if venta > 120:
+        meses_fuertes = meses_fuertes + 1
+for mes, venta in enumerate(ventas_mensuales, start=1):
+    print(f"Mes {mes}: {venta}")
