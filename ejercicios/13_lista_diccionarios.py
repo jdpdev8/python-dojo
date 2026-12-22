@@ -58,4 +58,12 @@ empresas = [
 ]
 
 # ---- TU CÓDIGO AQUÍ ----
+nombres = []
+for empresa in empresas:
+    nombres.append(empresa["nombre"])
+print(nombres)
 
+total_ventas = 0
+for empresa in empresas:
+    total_ventas = total_ventas + (empresa["ventas"])
+print(total_ventas)

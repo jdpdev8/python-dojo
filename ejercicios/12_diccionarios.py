@@ -61,3 +61,22 @@ frase = "el fondo compra el activo y el banco financia el activo"
 
 # ---- TU CÓDIGO AQUÍ ----
 
+# PARTE A
+contacto["email"] = "ana@ejemplo.com"
+contacto["edad"] = 31
+del contacto["ciudad"]
+claves = list(contacto.keys())
+
+# PARTE B
+conteo = {}
+for palabra in frase.split():
+    conteo[palabra] = conteo.get(palabra, 0) + 1
+
+mas_repetida = ""
+max_veces = 0
+for palabra, veces in conteo.items():
+    if  veces > max_veces:
+        mas_repetida = palabra
+        max_veces = veces
+
+print(conteo)

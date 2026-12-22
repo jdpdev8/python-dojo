@@ -54,3 +54,16 @@ CÓMO EJECUTARLO Y CORREGIRLO
 
 # ---- TU CÓDIGO AQUÍ ----
 
+# PARTE A:
+for multiplicador in range(1, 11):
+    print(f"7 x {multiplicador} = {7 * multiplicador}")
+
+# PARTE B:
+capital = 1000
+tasa = 0.07
+anios = 0
+while capital < 2000:
+    capital = capital * (1 + tasa)
+    anios += 1
+capital_final = round(capital, 2)
+print(f"Duplicado en {anios} años: {capital_final}")
