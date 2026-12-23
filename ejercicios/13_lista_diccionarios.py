@@ -58,12 +58,40 @@ empresas = [
 ]
 
 # ---- TU CÓDIGO AQUÍ ----
+
+# 1. nombres: lista con el nombre de cada empresa, en el mismo orden.
 nombres = []
 for empresa in empresas:
     nombres.append(empresa["nombre"])
 print(nombres)
 
+# 2. total_ventas: suma de las ventas de todas.
 total_ventas = 0
 for empresa in empresas:
     total_ventas = total_ventas + (empresa["ventas"])
 print(total_ventas)
+
+# 3. industriales: lista con los nombres de las empresas del sector "Industrial".
+industriales = []
+for empresa in empresas:
+    if empresa["sector"]=="Industrial":
+        industriales.append(empresa["nombre"])
+print(industriales)
+
+# 4. mayor_ebitda: el NOMBRE de la empresa con más EBITDA.
+mayor = empresas[0]
+for empresa in empresas:
+    if empresa["ebitda"] > mayor["ebitda"]:
+        mayor = empresa
+mayor_ebitda = mayor["nombre"]
+print(mayor_ebitda)
+
+# 5. margenes: diccionario nombre -> margen EBITDA (ebitda / ventas) redondeado a 3 decimales. Por ejemplo, margenes["Alfa"] -> 0.15
+margenes = {}
+for empresa in empresas:
+    margenes[empresa["nombre"]] = round(empresa["ebitda"] / empresa["ventas"], 3)
+print(margenes)
+
+# 6. Muestra cada empresa con su margen en porcentaje con 1 decimal (e.g., Alfa: 15.0%)
+for nombre, margen in margenes.items():
+    print(f"{nombre}: {margen * 100:.1f}%")

@@ -78,5 +78,4 @@ for palabra, veces in conteo.items():
     if  veces > max_veces:
         mas_repetida = palabra
         max_veces = veces
-
 print(conteo)
